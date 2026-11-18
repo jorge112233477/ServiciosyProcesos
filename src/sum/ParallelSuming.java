@@ -1,5 +1,8 @@
 package sum;
 
+
+import java.util.ArrayList;
+import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
@@ -8,32 +11,16 @@ public class ParallelSuming {
 	
 	public static void main(String[] args) {
 		
-		// create a thread pool object, the threads in the pool
-		ExecutorService executor =
-		Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());
-		System.out.println("the number of processors: " + Runtime.getRuntime().availableProcessors());
 		
-		// define a runnable task for a thread
-		Runnable task = () -> {
-			
-			System.out.println("thread name is : " + Thread.currentThread().getName());
-			
-			
-		};
+		//Define variables 
+		ArrayList<Integer> nums = new ArrayList<>(100000);
+		//int[] array = new int[1000]
+		List<Integer> nums2 = new ArrayList<>(100000);
 		
-		//submit task tp the thread pool
-		executor.submit(task);
-		executor.submit(task);
-		executor.submit(task);
-		executor.submit(task);
-		for (int i = 0; i < 20; i++) {
-			executor.submit(task);
-			
-		}
+		ExecutorService executorService = Executors.newFixedThreadPool(Runtime.getRuntime().availableProcessors());		
+		 
 		
 		
-		
-		Thread thread;
 	}
 
 }
