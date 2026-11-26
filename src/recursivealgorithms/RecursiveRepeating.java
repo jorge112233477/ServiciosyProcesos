@@ -20,6 +20,14 @@ public class RecursiveRepeating {
     } 
 
     private static void repeatJob(int i) {
-        System.out.println("repeat job" + i);
-    }
+    	if(i < 10) {
+    	    System.out.println("repeat job" + i);
+    	    repeatJob(i + 1);
+    	}
+        
+    
+    
+   
+
+}
 }
