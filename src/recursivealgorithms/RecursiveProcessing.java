@@ -2,6 +2,7 @@ package recursivealgorithms;
 
 import java.util.ArrayList;
 
+
 public class RecursiveProcessing {
 	
 	
@@ -22,7 +23,24 @@ public class RecursiveProcessing {
 		System.out.println(nums[3]);
 
 		
+		
+		for (int i = 0; i < nums.length + 1; i++) {
+			++nums[i - 1];
+			nums[i - 1] = nums[i - 1] + 1;
+			System.out.println("values from loop " + nums[i - 1]);
+			
+		}
+		
+		increment(1); 
+		
 	}
+
+	private static void increment(int i) {                         
+		// TODO Auto-generated method stub
+		
+	}
+	
+	
 	
 	
 	
